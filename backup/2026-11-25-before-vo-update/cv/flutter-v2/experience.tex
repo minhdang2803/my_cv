@@ -1,0 +1,126 @@
+%-------------------------------------------------------------------------------
+% SECTION TITLE
+%-------------------------------------------------------------------------------
+\cvsection{Work Experience}
+
+%-------------------------------------------------------------------------------
+% CONTENT (Flutter v2: Flutter products first; native work reordered (Flutter-relevant first) and Features shortened)
+% Each company lists its general responsibilities first, then its key projects.
+% NOTE: no blank lines inside \cventry arguments (it breaks compilation).
+%-------------------------------------------------------------------------------
+\begin{cventries}
+
+%---------------------------------------------------------
+\cventry
+    {Software Engineer} % Job title
+    {VinSmart Future} % Organisation
+    {Ho Chi Minh City, Vietnam} % Location
+    {Nov 2025 -- Present} % Date(s)
+    {
+      \begin{cvitems}
+        \item Build Flutter and native apps, mini apps and web portals for Vingroup across \textbf{8 products}; own App Store / Google Play releases.
+        \item \textbf{Vinhomes Offices (VO)} -- Flutter app for office tenants.
+        \begin{itemize}
+          \item \textbf{Bootstrapped the Flutter codebase as a Melos monorepo}; refactored routes, themes and shared widgets, and set up \textbf{GitLab CI}, CODEOWNERS and the App Store Connect / Google Play Console projects.
+          \item Built account flows -- Vingroup ID SSO, password and \textbf{biometric login}, sign-up, password reset, profile, \textbf{ID card + face verification} -- plus office selection, multi-language, employee management, elevator calling, news and push.
+        \end{itemize}
+        \item \textbf{Vinhomes Office Leasing (VOL, incl. VOL-Premium)} -- Flutter app, mini app and web for office leasing.
+        \begin{itemize}
+          \item Built the Flutter Home Dashboard, Utility Hub (favorites, edit/reorder) and Profile; maintained the Android side (library upgrades, unused-module clean-up, \textbf{16 KB alignment}) and added pre-commit hooks.
+          \item Built the mini app (Home, news, account, notifications, appointments) and \textbf{elevator calling} via TechnoPark APIs with local history/favorites; improved Leasing Office pages and English localization.
+        \end{itemize}
+        \item \textbf{Native \& platform work} -- TechnoPark smart office, VPMS township operations, Vinhomes Resident super app, Market Agent, MyVincom and the Vincom Security website.
+        \begin{itemize}
+          \item \textbf{Super app \& native SDKs:} contributed to the Vinhomes Resident super-app platform and mini-app developer guides; integrated \textbf{Intercom}, \textbf{Stringee VoIP} calling and an HTML5 mini-app SDK on iOS/Android.
+          \item \textbf{Auth \& security:} Microsoft Azure SSO, \textbf{OAuth 2.0 PKCE}, 2FA and jailbreak/root detection, biometric-bound tokens with Android Keystore, and \textbf{TOTP} (backend, challenge API, admin UI); resolved security audit findings.
+          \item \textbf{Modernization \& stability:} iOS 26 / Liquid Glass and UIScene migration, CocoaPods clean-up, \textbf{Kingfisher downsampling} across \textasciitilde30 cells/views, Realm/R8 crash fixes, 16 KB support and \textbf{Sentry}.
+          \item \textbf{CI/CD \& web:} build pipelines, \textbf{fastlane} + Firebase App Distribution, SwiftLint; a Miniportal admin web (roles, permissions, org tree) and a corporate website/CMS with \textbf{Next.js}, \textbf{Strapi} and AWS.
+          \item \textbf{Features:} shift scheduling, face registration with ID upload, voucher QR scanning and a sales toolkit (SalesKit).
+        \end{itemize}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\cventry
+    {Mobile Engineer} % Job title
+    {YQueue Singapore} % Organisation
+    {Ho Chi Minh City, Vietnam} % Location
+    {Apr 2025 -- Nov 2025} % Date(s)
+    {
+      \begin{cvitems}
+        \item Developed F\&B apps with \textbf{MVVM}, \textbf{Clean Architecture} and \textbf{Provider}; migrated a legacy app to the new architecture and upgraded the Flutter SDK across 3 projects.
+        \item Reviewed teammates' code, wrote tests, ran full-app regression tests and published releases to App Store and Google Play.
+        \item \textbf{Online Management System (OMS)} \textit{(team of 7)} -- routes orders to kitchen, packing and delivery and tracks the order lifecycle in real time.
+        \begin{itemize}
+          \item Built the \textbf{thermal receipt-printer protocol} via Flutter MethodChannel over \textbf{BLE and LAN}, including QR code printing.
+          \item Improved \textbf{WebSocket loading performance by \textasciitilde30\%}; built Quick Order and Cash Drawer Report features.
+          \item Maintained and enhanced LAN synchronization and the local data-sync pipeline (SQLite).
+        \end{itemize}
+        \item \textbf{Self-service Kiosk} \textit{(team of 10)} -- kiosk app with table and standing modes for browsing menus, ordering and paying.
+        \begin{itemize}
+          \item Implemented \textbf{fuzzy search} across menu items and modifiers, an offline-first local database with \textbf{Drift}, and customer receipt printing.
+        \end{itemize}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\cventry
+    {Mobile Engineer} % Job title
+    {Relia Software} % Organisation
+    {Ho Chi Minh City, Vietnam} % Location
+    {Sep 2024 -- Apr 2025} % Date(s)
+    {
+      \begin{cvitems}
+        \item \textbf{Dote -- Portable Baby Monitor} -- app controlling smart baby products (stroller, crib) over Wi-Fi and BLE: camera, humidity, lights and motion.
+        \begin{itemize}
+          \item Built the app with \textbf{MVVM} and \textbf{BLoC}; implemented \textbf{BLE} features including \textbf{firmware OTA updates}, and IoT messaging over \textbf{MQTT}.
+          \item Embedded \textbf{RTSP camera streaming} with an adjustable viewport.
+          \item Integrated passwordless login with \textbf{AWS Cognito}, an \textbf{AI chat} with \textbf{AWS Bedrock} (Claude Haiku), \textbf{in-app purchases} via native Android/iOS APIs, and deep links (App Links, Universal Links, custom URL schemes).
+          \item Wrote refactoring proposals and unit tests; deployed to App Store and Google Play.
+        \end{itemize}
+        \item \textbf{Board Games App} \textit{(team of 11)} -- one app hosting many card and dice board games.
+        \begin{itemize}
+          \item Built UI with \textbf{MVVM} and \textbf{Riverpod}, wrote unit tests for game logic and developed the Web/PWA version with \textbf{Flutter Web}.
+        \end{itemize}
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\cventry
+    {Mobile Engineer} % Job title
+    {Con Cung Joint Stock Company} % Organisation
+    {Ho Chi Minh City, Vietnam} % Location
+    {Mar 2023 -- Sep 2024} % Date(s)
+    {
+      \begin{cvitems}
+        \item \textbf{Con Cung e-Commerce 5.0} \textit{(team of 7)} -- Flutter e-commerce app for mother-and-baby products that hosts several mini apps.
+        \begin{itemize}
+          \item Built features with \textbf{MVVM} and \textbf{GetX}: push notifications, user profile, product detail (discounts, gifts, campaigns) and promo add-to-cart.
+          \item Integrated search APIs with front-end optimizations; built and maintained an internal permission-handler library.
+        \end{itemize}
+        \item \textbf{Switchboard Mini App} \textit{(team of 2)} -- lets customers call and message Con Cung's customer care.
+        \begin{itemize}
+          \item Integrated the \textbf{OmiCall VoIP SDK} for calling and texting, and \textbf{embedded the Flutter mini app into the native Android and iOS apps}.
+          \item Built a \textbf{Flutter-to-native} add-to-cart flow for customers chatting with support agents.
+        \end{itemize}
+        \item \textbf{POS 2.0} \textit{(team of 2)} -- mobile point-of-sale app for store staff.
+        \begin{itemize}
+          \item Built sales, cart and promo/gift-combo logic, animated campaigns (``Check In Get Gifts'', ``Lucky Draw'') and insurance management.
+        \end{itemize}
+        \item \textbf{Promotion landing pages} -- multi-layout web pages built with \textbf{Flutter Web}, embedded into a desktop app via web view.
+      \end{cvitems}
+    }
+
+%---------------------------------------------------------
+\cventry
+    {Mobile Developer Intern} % Job title
+    {Viettel Business Solution} % Organisation
+    {Ho Chi Minh City, Vietnam} % Location
+    {Apr 2022 -- Jan 2023} % Date(s)
+    {
+      \begin{cvitems}
+        \item Developed features and fixed bugs for \textbf{DMS ONE v4}, a distribution management system.
+      \end{cvitems}
+    }
+
+\end{cventries}
